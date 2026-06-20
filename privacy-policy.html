@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Hydrate App</title>
+  <meta name="description" content="Privacy Policy for Hydrate — Strict Hydration Reminder Android app. Learn how we handle camera access, notifications, and analytics data." />
+  <link rel="canonical" href="https://hydrateapp.in/privacy-policy.html" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Privacy Policy — Hydrate App" />
+  <meta property="og:url" content="https://hydrateapp.in/privacy-policy.html" />
+  <meta property="og:site_name" content="Hydrate App" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">Hydrate<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/#features">Features</a></li>
+      <li><a href="/#download" class="nav-cta">Download Free</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="policy-hero">
+  <div class="section-inner">
+    <a href="/" class="nav-back">← Back to Hydrate</a>
+    <p class="section-label">Legal</p>
+    <h1 style="font-size: clamp(1.8rem, 3vw, 2.6rem); margin-bottom: 0.5rem;">Privacy Policy</h1>
+    <p style="color: var(--text2); font-size: 1rem;">Hydrate — Strict Hydration Reminder</p>
+    <span class="policy-updated">Last updated: 20 June 2026</span>
+  </div>
+</div>
+
+<div class="policy-body">
+
+  <p>This Privacy Policy describes how the Hydrate application ("Hydrate", "we", "us", or "our") handles information when you use our Android application. We have written this policy to be as clear and direct as possible — we do not sell your data, we do not collect personal information, and the app works primarily offline.</p>
+
+  <p>If you have questions or concerns, contact us at <a href="mailto:vaibhavgupta.rishikesh@gmail.com">vaibhavgupta.rishikesh@gmail.com</a>.</p>
+
+  <h2>1. Information We Do Not Collect</h2>
+
+  <p>Hydrate does not require you to create an account. We do not collect your name, email address, phone number, or any other personally identifiable information. We do not require you to log in with Google, Facebook, or any third-party service.</p>
+
+  <h2>2. Camera Access</h2>
+
+  <p>Hydrate requests camera permission solely for the photo verification feature in Strict Mode. When you open the verification screen, your camera activates to detect whether a drinking vessel (cup, glass, mug, or bottle) is visible in frame.</p>
+
+  <ul>
+    <li><strong>Photos are never saved.</strong> No image is written to your device's gallery or any storage location.</li>
+    <li><strong>Photos are never uploaded.</strong> The camera feed is processed entirely on-device using on-device machine learning. No image data leaves your phone.</li>
+    <li><strong>Camera is never active in the background.</strong> Camera access is granted only while the verification screen is open and terminates immediately when you leave it.</li>
+  </ul>
+
+  <p>Camera permission is required only if you use Strict Mode. If you use standard reminder mode, you may deny camera permission and all other functionality continues to work normally.</p>
+
+  <h2>3. Notifications</h2>
+
+  <p>Hydrate requests permission to send notifications in order to deliver your scheduled water reminders. Notification content (reminder text, drinking progress) is generated locally on your device and is not transmitted to any server.</p>
+
+  <p>Hydrate uses Android's <code>AlarmManager.setAlarmClock()</code> API to schedule reminders. This means reminders are managed entirely by the Android operating system and do not require a background service or network connection to fire.</p>
+
+  <h2>4. Data Stored Locally on Your Device</h2>
+
+  <p>The following information is stored in a local database on your device only:</p>
+
+  <ul>
+    <li>Your reminder schedule preferences (wake time, sleep time, interval, daily goal)</li>
+    <li>Your daily water intake log (number of glasses recorded per day)</li>
+    <li>Whether Strict Mode and Escape Lock are enabled</li>
+    <li>Whether you have completed the onboarding flow</li>
+    <li>Your morning check-in preferences</li>
+  </ul>
+
+  <p>This data is stored using Android's Room database and DataStore, both of which keep data local to your device. This data is included in Android's standard app backup if you have backup enabled in your device settings, but it is not accessible to us.</p>
+
+  <p>If you uninstall the app, all locally stored data is permanently deleted.</p>
+
+  <h2>5. Diagnostic Logging (Debug Builds Only)</h2>
+
+  <p>Debug versions of Hydrate (used during development and testing) maintain a local log of reminder scheduling events — specifically, when a reminder was scheduled and when it actually fired. This log is used to diagnose missed reminders on Samsung and other devices with aggressive battery management.</p>
+
+  <p>This log exists only in debug builds distributed directly to testers. It does not exist in the release version available on Google Play. No log data is transmitted anywhere.</p>
+
+  <h2>6. Analytics and Crash Reporting (Release Builds Only)</h2>
+
+  <p>The release version of Hydrate (available on Google Play) includes two Firebase services operated by Google:</p>
+
+  <h3>Firebase Crashlytics</h3>
+  <p>Crashlytics automatically reports crashes and non-fatal errors to help us identify and fix bugs. Reports include the device model, Android version, app version, the code location where the crash occurred, and a stack trace. Reports do not include your name, email address, phone number, reminder content, or drinking history.</p>
+
+  <h3>Firebase Analytics</h3>
+  <p>Analytics collects anonymised event data such as which screens are viewed, whether Strict Mode is enabled, and how often reminders are completed versus skipped. This helps us understand which features are most useful and prioritise improvements. No personally identifiable information is associated with these events.</p>
+
+  <p>Both Firebase services are operated by Google LLC. Firebase data is processed in accordance with <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. You can opt out of analytics data collection at the Android system level via Settings → Google → Ads → Opt out of Ads Personalisation.</p>
+
+  <p>These Firebase services are disabled in debug builds. They are active only in the production release on Google Play.</p>
+
+  <h2>7. Third-Party Services</h2>
+
+  <p>Hydrate does not integrate with any third-party social networks, advertising networks, payment processors (outside of Google Play's standard billing), or data brokers. The only third-party service active in the production app is Firebase (Google), described in Section 6.</p>
+
+  <h2>8. Children's Privacy</h2>
+
+  <p>Hydrate is not directed at children under the age of 13. We do not knowingly collect any information from children under 13. If you believe a child under 13 has used the app, please contact us and we will take appropriate steps.</p>
+
+  <h2>9. Data Retention</h2>
+
+  <p>Local on-device data is retained until you uninstall the app or clear the app's data from your device settings. Crash reports in Firebase Crashlytics are retained for 90 days per Google's standard policy. Analytics events are retained for 14 months per Firebase's default retention setting.</p>
+
+  <h2>10. Your Rights</h2>
+
+  <p>Because Hydrate does not collect personally identifiable information, there is no personal data to access, export, or delete from our side. All user-generated data (your reminder schedule and drinking log) lives entirely on your device and is under your control at all times. You can clear it at any time by going to Settings → Apps → Hydrate → Storage → Clear Data on your device.</p>
+
+  <p>If you are located in the European Economic Area, United Kingdom, or California, and believe you have rights under GDPR, UK GDPR, or CCPA that require us to take action, please contact us at <a href="mailto:vaibhavgupta.rishikesh@gmail.com">vaibhavgupta.rishikesh@gmail.com</a>. We will respond within 30 days.</p>
+
+  <h2>11. Security</h2>
+
+  <p>Because Hydrate processes data locally on your device and transmits only anonymised crash and analytics data over encrypted HTTPS connections to Firebase, the attack surface for data exposure is minimal. We do not operate servers that store user data and therefore cannot be subject to a server-side data breach affecting your personal information.</p>
+
+  <h2>12. Changes to This Policy</h2>
+
+  <p>We may update this Privacy Policy from time to time. When we do, we will update the "Last updated" date at the top of this page. We encourage you to review this policy periodically. Continued use of the app after a policy change constitutes your acceptance of the updated policy.</p>
+
+  <h2>13. Contact</h2>
+
+  <p>If you have questions, concerns, or requests related to this Privacy Policy, please contact:</p>
+
+  <p>
+    <strong>Hydrate App</strong><br />
+    Email: <a href="mailto:vaibhavgupta.rishikesh@gmail.com">vaibhavgupta.rishikesh@gmail.com</a>
+  </p>
+
+  <p style="margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); font-size: 0.85rem; color: var(--muted);">
+    This policy applies to the Hydrate Android application (package: com.tranquilwaters.waterreminder) published on Google Play under the listing name "Strict Hydration Reminder".
+  </p>
+
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-logo">Hydrate<span>.</span></span>
+    <ul class="footer-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/#features">Features</a></li>
+      <li><a href="privacy-policy.html">Privacy Policy</a></li>
+      <li><a href="mailto:vaibhavgupta.rishikesh@gmail.com">Contact</a></li>
+    </ul>
+    <p class="footer-copy">© 2026 Hydrate. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
